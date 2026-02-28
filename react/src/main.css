@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "./css/input.css";
+@import "./css/button.css";
+
+
+html {
+    font-family: "Playfair Display", serif;
+    overflow-y: scroll;
+}
+
+/* Scrollbar width */
+html::-webkit-scrollbar {
+    width: 8px;
+}
+
+/* Scrollbar track */
+html::-webkit-scrollbar-track {
+    background: #000000ce;
+}
+
+/* Scrollbar thumb */
+html::-webkit-scrollbar-thumb {
+    background: #ffc039;
+    border-radius: 4px;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+    background: #ffbb00;
+}

@@ -1,0 +1,16 @@
+.defaultButton{
+    width: 100%;
+    padding: 0.75rem 0;        
+    background-color: black;    
+    color: white;                
+    font-weight: 500;            
+    transition: all 0.2s ease;   
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.defaultButton:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 0 8px 3px #ffc400;
+}

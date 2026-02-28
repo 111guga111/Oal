@@ -1,0 +1,12 @@
+
+.defaultInput{
+    color: black;       
+    border: 2px solid black;
+    padding: 0.5rem;
+    transition: all 0.4s ease;
+}
+
+.defaultInput:focus {
+    outline: none;
+    box-shadow: 0 0 2px 3px #fcd34d;
+}
